@@ -37,13 +37,16 @@ public class MethodsArray1 {
     }
 }
 
+
 /*
 HW
 1.
 public static int arraySum(byte[]ar)
 ar->{3, 127, 5, -15, 8};
 return sum of elements
+
 2.
+
 public static double arraySum(double[] ar)
 ar-> {8.3, 7.23, 9.12, -23.3, -2.1};
 return sum of elements
